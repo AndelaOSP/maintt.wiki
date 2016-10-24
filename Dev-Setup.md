@@ -2,7 +2,7 @@
 
 - Fork and Clone the Repo
 
-- Create a VirtualEnv for the project, see instructions here.
+- Create a VirtualEnv for the project, see [the guide here](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
 - `cd` into the `/maintt` package and run:
 ```
