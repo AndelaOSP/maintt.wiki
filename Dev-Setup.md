@@ -2,6 +2,15 @@
 
 - Fork and Clone the Repo
 
+- Rename the `maintt/maintt/.env.example` file to `.env` and update the configurations appropriately:
+```
+DB_NAME=maintt
+DB_USER=travis
+DB_PASS=
+DB_HOST=localhost
+DB_PORT=3306
+```
+
 - Create a VirtualEnv for the project, see [the guide here](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
 - `cd` into the `/maintt` package and run:
